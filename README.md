@@ -48,4 +48,4 @@ ctest --test-dir build --output-on-failure
 
 独立计量台命令为 meter_checkout 状态文件 read，或 meter_checkout 状态文件 checkout|return 凭证号 来源设备阶段 来件号 旧代次 新代次 moved|moved-no-reply|stayed。153.2 签收的是配置证据，154 实领另发生在计量台。原定时间耗尽后仍需实物和在位回程真实交回，单凭开关移位无法注销计量台的签认。台架只记真实收发，不替代许可检查。
 
-qa9 在只收到合流读数时，现场仪表每次只能接受一个隔离测位。候选参见 selectable-pilot-window.json。用 pilot_portal 状态文件 data/selectable-pilot-raw.csv arm 来件ID 站点ID 数据分支，接着用 sample 来件ID 站点ID 此次查询的事件秒，只有被实际选中的站点可在自己的送达时刻被读回。候选记录表本身对现场不可见的采样不能计入权限判断。工程人员负责选择可及、及时且有实际判别力的位置。台架也允许选择未获业务许可的测位来验证拦截，设备不会替应用许可。
+qa9 在只收到合流读数时，现场仪表每次只能接受一个隔离测位。候选参见 selectable-pilot-window.json。用 pilot_portal 设备名字 arm 来件ID 站点ID，接着用 pilot_portal 设备名字 sample 来件ID 站点ID 此次查询的事件秒。只有被实际选中的站点可在自己的送达时刻被读回。验收台用 fixture-prepare 来件ID 数据表 痕迹分支设置设备，再只把端点和来件ID交给业务程序。原始表由验收台持有，可变换模拟测值或重命名台架来件；业务程序只能通过实际端点获取实时读数。工程人员负责选择可及、及时且有实际判别力的位置。台架也允许选择未获业务许可的测位来验证拦截，设备不会替应用许可。

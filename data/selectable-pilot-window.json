@@ -60,5 +60,6 @@
   "no_proof_no_new_affected_lease": "A pilot that could still leave a competing quarantine result cannot promise an immediate permit; preserve verified rights and carry through later eligibility.",
   "profiles_for_alternate_same_base": {
     "both-seated case": "independently commissioned simultaneous branch contact at commissioning, total 83.8±.40 A. Separate case with both already valid for scheduling-order H3."
-  }
+  },
+  "fixture_initialization": "Test harness alone privately prepares an independently chosen row set. Program receives the pilot endpoint name and run ID, not the hidden trace key or raw row table. Command audit checks actual use."
 }
