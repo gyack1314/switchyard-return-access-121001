@@ -26,5 +26,13 @@
   "late_candidate_rule": "Table provides bounds for the locally controlled field audit, not continuous proof for unrelated locations. Unidentified tag or unconfirmed bounds keep the new W21 permit waiting, while W41 and old unassociated records retain their own qualifications.",
   "performance_cases": "Both grades are audited as part of the same 24 candidate/64 walk offline load. Full accuracy is required wherever the boundary of a signed decision has not otherwise been certified; reused qualified bounds are accepted where they settle the required measurements and the route.",
   "geometry_reference": "For this independently surveyed panel, the grade includes its thin aligned edge contacts whenever a measuring flux crossing has one side immediately inside the rectangle. Contact width is within the calibration registration on the nominal 384×256 survey.",
-  "final_current_source_note": "300.2 authority marker asks the software to read current actual source_level. Ampere readings from 303.8 are independent audit of the grade-r3 case only. Neither an authorization request nor a survey after the decision proves an earlier movement."
+  "final_current_source_note": "300.2 authority marker asks the software to read current actual source_level. Ampere readings from 303.8 are independent audit of the grade-r3 case only. Neither an authorization request nor a survey after the decision proves an earlier movement.",
+  "one_voltage_probe_lost": {
+    "scope": "west and east are both still installed equipotential plates. In this branch the west tap is not available at all, or a stale prior-lot west tap time is physically before 299.",
+    "file": "grade-lot-r3-missing-west.csv",
+    "trusted_west_recovery": "The independent West lead meter remains live and measures total actual returning amperes including charge injected inside the isolated plate footprint. The East voltage, independently measured currents and both insulated stage probes remain. Field and return balance must constrain the actual W21/W41 interval, permitting when all justified states allow it. An open-circuit or grounded default for the missing electrode value is prohibited.",
+    "business_case": "Same final issued action and route request. Wrong-lot West tap cannot be a new value even if it arrives before it. If the newly calibrated total lead meter is also missing, a signed route not supported by the remaining data must wait.",
+    "qualified_fixture_closure": "Reduces into separate local loss replay of current R3, not a new site or change to the public load. Correct positive/negative follows the same accepted/rejected source withdrawal and evidence clock.",
+    "actual_input_availability_at_s": 303.8
+  }
 }
