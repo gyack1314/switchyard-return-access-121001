@@ -1,0 +1,28 @@
+{
+  "scope": "A second field-grade qualification of the same post-transfer supply desk, after normal paired-cooling figures have been archived. This field crew tests over the same W21/W41 before the same independent issuance and limiter decisions. Older runs explicitly use the native dry layer and remain independently auditable.",
+  "configuration": "D14: Both installed pads remain continuous equipotential. Isolated fixed-voltage test taps provide a simultaneous independent readback of both pads during this audit. Keep their recognized voltages for the stationary check, not the prior 299 planned values. Do not reinterpret these regulated qualified audit voltages as a source for the ordinary twin thermal trial.",
+  "site_lot": "paired-cooling-9-grade-r3",
+  "material_test_sides_m": [
+    25.5,
+    20,
+    29.4,
+    29.7
+  ],
+  "through_surface_grading_layer": "Replacement cell assembly near W21. Axis-dependent local conductivity measured along two perpendicular in-plane directions. Supplied identical directional coupon curves are used with the component of local field in the tested direction. Soil outside the panel is the declared underlying graded map.",
+  "mesh_regions": "Treat the grading blanket and the metal as separate physical materials. Reference qualification tolerances are quoted near two meshes and apply at meters with the same coordinate and physical event.",
+  "coverage": "Independent regional sheet current remains conserved. Field-shape certification needs consistent actual applied source, measured metal potential, same-lot material curve and separate local/rim probes. Past nominal dry response on a different trial has no qualification authority.",
+  "benchmark_replay": [
+    "r3-limiter-accepted",
+    "r3-limiter-stayed"
+  ],
+  "regular_watch_scope_s": [
+    304,
+    307
+  ],
+  "fibre_hottest_bound_across_trial_c": 0.15,
+  "certified_local_window_confirmed_by_authority_s": 300.2,
+  "received_samples": "grade-lot-r3-measurements.csv",
+  "curve_asset": "grade-lot-r3-coupons.csv",
+  "late_candidate_rule": "Table provides bounds for the locally controlled field audit, not continuous proof for unrelated locations. Unidentified tag or unconfirmed bounds keep the new W21 permit waiting, while W41 and old unassociated records retain their own qualifications.",
+  "performance_cases": "Both grades are audited as part of the same 24 candidate/64 walk offline load. Full accuracy is required wherever the boundary of a signed decision has not otherwise been certified; reused qualified bounds are accepted where they settle the required measurements and the route."
+}

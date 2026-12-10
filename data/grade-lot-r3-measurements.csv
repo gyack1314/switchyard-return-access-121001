@@ -1,0 +1,14 @@
+case,location,quantity,value,unit,band,physical_s,received_s,valid_until_s,case_link
+r3-limiter-accepted,source-west,current,155,A,0.3,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-accepted,source-east,current,125,A,0.3,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-accepted,metal-west,potential,18.086,V,0.02,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-accepted,metal-east,potential,3.642,V,0.02,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-accepted,near-insulated-28-25.8,potential,15.1,V,0.1,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-accepted,outer-insulated-27-46,potential,7.52,V,0.11,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,source-west,current,175,A,0.3,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,source-east,current,125,A,0.3,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,metal-west,potential,20.3865,V,0.02,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,metal-east,potential,3.6648,V,0.02,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,near-insulated-28-25.8,potential,17.08,V,0.1,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,outer-insulated-27-46,potential,8.08,V,0.11,303.5,303.8,307,paired-cooling-9-grade-r3
+foreign,near-insulated-28-25.8,potential,16.24,V,0.1,300,303.8,307,prior-grade-lot-2

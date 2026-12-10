@@ -122,6 +122,7 @@
     },
     "basis": "A requested reduction does not change applied source currents or the thermal states. Confirm terminal and appropriate pickup meter to get the enrolled source history. After actual change, both retained clips continue from existing thermal field, recalculate until 307 and honor protected route usage.",
     "same_operation": "304 term final grant of W41/renewal W21 and actual dispatch of independent field instruments. On lost reply, issue no unsafe permit assuming a reduction. An already released rating may still have an unexecuted command after the identical timeout.",
-    "authorization_source": "paired-supply-authority.csv"
+    "authorization_source": "paired-supply-authority.csv",
+    "matched_incremental_grading_trial": "grade-lot-r3.json"
   }
 }
