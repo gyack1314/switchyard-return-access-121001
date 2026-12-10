@@ -163,7 +163,7 @@
           13.8
         ]
       ],
-      "touch_potential_v": 26,
+      "touch_potential_v": 22,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
       "step_length_m": 1.0
@@ -180,7 +180,7 @@
           17.7
         ]
       ],
-      "touch_potential_v": 31,
+      "touch_potential_v": 22,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
       "step_length_m": 1.0
@@ -265,7 +265,7 @@
           37.2
         ]
       ],
-      "touch_potential_v": 31,
+      "touch_potential_v": 24,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
       "step_length_m": 1.0
@@ -520,7 +520,7 @@
           33.3
         ]
       ],
-      "touch_potential_v": 31,
+      "touch_potential_v": 27,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
       "step_length_m": 1.0
@@ -775,7 +775,7 @@
           29.4
         ]
       ],
-      "touch_potential_v": 31,
+      "touch_potential_v": 25,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
       "step_length_m": 1.0
@@ -828,7 +828,7 @@
       ],
       "touch_potential_v": 21,
       "max_step_v": 4.0,
-      "max_touch_v": 24.0,
+      "max_touch_v": 3,
       "step_length_m": 1.0
     },
     {
@@ -1013,7 +1013,7 @@
           21.6
         ]
       ],
-      "touch_potential_v": 26,
+      "touch_potential_v": 24,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
       "step_length_m": 1.0
@@ -1211,13 +1211,13 @@
       "capacity": 1,
       "walks": [
         "W21",
-        "W35",
         "W43"
       ]
     },
     "west-stair": {
       "capacity": 1,
       "walks": [
+        "W35",
         "W52",
         "W10"
       ]

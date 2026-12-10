@@ -238,7 +238,12 @@
           154,
           199
         ]
-      }
+      },
+      "completed_checks_at_before_switch": [
+        "W23",
+        "W38"
+      ],
+      "waiting_area": "east-isolated-wait"
     },
     {
       "crew": "qa-west",
@@ -270,14 +275,18 @@
           154,
           199
         ]
-      }
+      },
+      "completed_checks_at_before_switch": [
+        "W47"
+      ],
+      "waiting_area": "west-isolated-wait"
     },
     {
       "crew": "meter",
       "entry": "W00",
       "check": [
         "W10",
-        "W42"
+        "W41"
       ],
       "valid_return_sets": [
         [
@@ -308,7 +317,8 @@
       "alternate_late_window_s": [
         211,
         244
-      ]
+      ],
+      "late_possible_after_old_clear_s": 211
     }
   ],
   "events": [
@@ -359,6 +369,55 @@
       "s": 238,
       "action": "return",
       "crew": "qa-west"
+    }
+  ],
+  "switch_request": {
+    "config": "C16",
+    "first_requested_s": 95,
+    "earliest_s": 144,
+    "paired_exchange_valid_s": [
+      137,
+      144
+    ],
+    "requires_both_ack": "exchange-v1",
+    "update_id": "QX334",
+    "keep_old_if_pending_or_rejected": true,
+    "meter_can_request_with_any_complete_route": true
+  },
+  "new_exchange_events": [
+    {
+      "s": 137,
+      "action": "offer-paired-route-change",
+      "id": "exchange-v1"
+    },
+    {
+      "s": 139,
+      "action": "acknowledge",
+      "crew": "qa-east",
+      "id": "exchange-v1",
+      "waiting_at": "east-isolated-wait"
+    },
+    {
+      "s": 140,
+      "action": "acknowledge",
+      "crew": "qa-west",
+      "id": "exchange-v1",
+      "example_branches": [
+        "accept",
+        "reject"
+      ]
+    },
+    {
+      "s": 143,
+      "action": "read-permits-and-interlock"
+    },
+    {
+      "s": 144,
+      "action": "controller-switch-if-confirmed"
+    },
+    {
+      "s": 211,
+      "action": "request-supported-meter-after-return"
     }
   ]
 }
