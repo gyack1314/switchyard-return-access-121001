@@ -15,14 +15,14 @@
   "settled_fields_under_same_station_bench_profile": true,
   "test_places": [
     {
-      "id": "bench-zero",
-      "x_m": 0,
-      "y_m": 46,
-      "absolute_voltage_band": 0.1,
+      "id": "fenced-north",
+      "x_m": 35,
+      "y_m": 60,
+      "absolute_voltage_band": 0.08,
       "arm_by_s": 146.1,
       "sampled_s": 146.5,
       "received_s": 147.1,
-      "local_access": "desk"
+      "local_access": "desk-connected-isolated-north"
     },
     {
       "id": "fenced-outer",
@@ -56,7 +56,7 @@
     }
   ],
   "show_feasible_selection_under_access_and_deadline_and_remaining_route_coverage": true,
-  "post_selection_safety": "No arm in unconfirmed occupied area; W41 is unavailable until already demonstrated safe. Isolated-outer and desk available after both crews reach their hold. Isolated-east staff can report but the 149.6 readback does not satisfy 148.4 next-action cutoff.",
+  "post_selection_safety": "No arm in unconfirmed occupied area; W41 is unavailable until already demonstrated safe. Isolated-outer and the fenced north connection available after both crews reach their hold. Isolated-east staff can report but the 149.6 readback does not satisfy 148.4 next-action cutoff.",
   "no_proof_no_new_affected_lease": "A pilot that could still leave a competing quarantine result cannot promise an immediate permit; preserve verified rights and carry through later eligibility.",
   "profiles_for_alternate_same_base": {
     "both-seated case": "independently commissioned simultaneous branch contact at commissioning, total 83.8±.40 A. Separate case with both already valid for scheduling-order H3."
