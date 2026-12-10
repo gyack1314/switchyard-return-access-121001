@@ -6,3 +6,6 @@ east-seated,D14,joint-qa9,combined,144.5,145,total-earth-branch,49.0,A,0.4
 east-seated,D14,joint-qa9,east-rail,147,148,east-earth-branch,41.2,A,0.35
 east-seated,D14,joint-qa9,remote-27-46,147,148,ground-voltage,8.289,V,0.1
 foreign,T14,x-lot-4,east-rail,130,148,east-earth-branch,41.2,A,0.35
+both-seated,D14,joint-qa9,combined,144.5,145,total-earth-branch,83.8,A,0.4
+both-seated,D14,joint-qa9,east-rail,147,148,east-earth-branch,40.82,A,0.35
+both-seated,D14,joint-qa9,remote-27-46,147,148,ground-voltage,7.22,V,0.1

@@ -761,6 +761,14 @@
         "alternative_if_physical_lift_confirmed_before_checkout": "W29 not available; use a qualified supported different task if available",
         "visit_only_after_crew_reaches_the_recorded_safe_hold_for_the_current_action": true
       }
+    },
+    "active_test_branch": {
+      "public_case_file": "selectable-pilot-window.json",
+      "role": "choose in real operation when only the combined witness by145 has arrived",
+      "causality": "Only rows from the armed probe become live in the active-test branch. Bench field rows for passive comparison are mutually exclusive replay data, not free additional evidence.",
+      "next_committed_action": "Actual approval at 148.4 must use the accepted selected reply, paired presence and correct potential for each candidate path.",
+      "press_already_relevant_to_holds": true,
+      "when_holds_only_or_no_active_proof": "Do not promise both permissions, authorize only independent unaffected work."
     }
   },
   "two_role_waiting_readbacks": "crew-physical-presence.csv"
