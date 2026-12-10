@@ -509,7 +509,7 @@
     },
     {
       "t_s": 148,
-      "physical": "qualified current-circuit witness",
+      "physical": "fresh signed one-pad series bound to each branch stage; see stage_track_schedule",
       "confirmation_scenarios": [
         "same-stage",
         "prior-stage"
@@ -575,9 +575,42 @@
           "4"
         ],
         "temporary_pad": null
+      },
+      "D14": {
+        "open_bonds": [],
+        "finite_pads": {
+          "1": "aux-west",
+          "4": "aux-east"
+        },
+        "operating_west_a": 175
+      },
+      "D1": {
+        "open_bonds": [
+          "4"
+        ],
+        "finite_pads": {
+          "1": "aux-west"
+        },
+        "operating_west_a": 175
+      },
+      "D4": {
+        "open_bonds": [
+          "1"
+        ],
+        "finite_pads": {
+          "4": "aux-east"
+        },
+        "operating_west_a": 175
       }
     },
-    "safety": "Teams awaiting confirmation shall be physically at signed isolated waiting points before pad 1 goes into a still-unqualified transitional clamp. Occupied return routes already verified through that stage may continue."
+    "safety": "Teams awaiting confirmation shall be physically at signed isolated waiting points before pad 1 goes into a still-unqualified transitional clamp. Occupied return routes already verified through that stage may continue.",
+    "stage_readback_binding": {
+      "T14": "x-lot-4",
+      "T16": "x-lot-5",
+      "D14": "joint-qa9",
+      "D1": "qa9-west-after-4",
+      "D4": "qa9-east-after-1"
+    }
   },
   "thermal_contact_calibration": {
     "known_nonlinear_contact_hypotheses": [
@@ -587,8 +620,11 @@
     "why_prior_low_amp_insufficient": "continuity tester operates only up to 1.5 A; weak surface film appears later when loaded",
     "conditions": {
       "valid_bench_generation": "probe-h5",
-      "tested_circuit": "x-lot-4",
-      "keep_contact_rights_while_uncertain": true
+      "keep_contact_rights_while_uncertain": true,
+      "test_circuit_by_stage": {
+        "T14": "x-lot-4",
+        "T16": "x-lot-5"
+      }
     },
     "linear_response_outside_the_contact_curves": "ground directions and matching different sources occur in the same safety evaluation",
     "stale_case_from_different_site_side": {
@@ -601,5 +637,67 @@
   "contact_repaired_hold": {
     "after_actual_contact_update": "Next step may be filed only after checking all remaining shared pilot states and live instrument lease",
     "physical_contact_revision_keeps_metrology_separate": true
-  }
+  },
+  "stage_track_schedule": {
+    "open-4-first": [
+      [
+        "C01",
+        144,
+        143
+      ],
+      [
+        "T16",
+        149,
+        148.5
+      ],
+      [
+        "C16",
+        151,
+        151
+      ]
+    ],
+    "open-1-first": [
+      [
+        "T14",
+        144,
+        143
+      ],
+      [
+        "C14",
+        151,
+        151
+      ],
+      [
+        "C16",
+        206,
+        205
+      ]
+    ],
+    "note": "Triple = phase, earliest possible physical move and earliest request; actual current-circuit evidence and protected retreat still required. Earlier isolated C16 pilots bind shared soil, not a transitional clamp disposition."
+  },
+  "temporary_auxiliary_dual_contact": {
+    "separate_event_scope": "auxiliary service revision qa9 on same yard, requires accepted first ordinary dry pilot and same shared soil/zero-offset scope",
+    "raw_input": "paired-feeder-field.csv",
+    "curves": "paired-feeder-bench.csv",
+    "arrivals": {
+      "mount_actual_s": 144,
+      "total_available_s": 145,
+      "branch_available_s": 148,
+      "physical_departure_choice_s": 151,
+      "confirm_single_lead_s": 153,
+      "request_meters_and_return_s": 154,
+      "other_departure_earliest_s": 206
+    },
+    "mount_precondition": "one accepted protection lease for each crew at its actual known isolated point. The stage certification for work stays separate from the mechanical mounting operation.",
+    "examples_current_switches": [
+      "BASE/D14/D1/C16",
+      "BASE/D14/D4/C16"
+    ],
+    "remove_physical_pad_not_just_cable": "D1 means pad 4 removed from soil, pad 1 remains present; D4 means pad 1 removed from soil, pad 4 remains. A timeout may mean removal already occurred. Fresh single-lead witness and active protected rights decide whether the next physical action and the pending job may proceed.",
+    "bidirectional_followup_possible": "work on two isolated near circuits can proceed subject to leave/hold rules; an accepted independent permit is not automatically revoked by missing a second command",
+    "stage_revision_candidate_relationship": "aux-west/east refer to a separately calibrated temporary strap. Earlier probe-h5 is not calibration for the aux-west strap.",
+    "c16_west_trial_current_a": 165,
+    "not_a_replaceable_direct_return_check": true
+  },
+  "two_role_waiting_readbacks": "crew-physical-presence.csv"
 }

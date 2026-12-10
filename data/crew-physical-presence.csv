@@ -1,0 +1,16 @@
+case,crew,actual_s,received_s,position,permission,operation_date
+paired-accepted,qa-east,139,139.1,east-isolated-wait,exchange-v1,qa9
+paired-accepted,qa-west,140,140.1,west-isolated-wait,exchange-v1,qa9
+paired-accepted,meter,141,141.1,external-wait,not-yet-issued,qa9
+paired-accepted,qa-east,210,210.1,outside,returned,qa9
+paired-accepted,qa-west,238,238.1,outside,returned,qa9
+paired-incomplete,qa-east,139,139.1,east-isolated-wait,exchange-v1,qa9
+paired-incomplete,qa-west,140,140.1,W52,held-existing,qa9
+paired-incomplete,meter,141,141.1,external-wait,not-yet-issued,qa9
+paired-incomplete,qa-east,210,210.1,outside,returned,qa9
+paired-incomplete,qa-west,238,238.1,outside,returned,qa9
+independent-metering,qa-east,139,139.1,east-isolated-wait,exchange-v1,qa9
+independent-metering,qa-west,140,140.1,west-isolated-wait,exchange-v1,qa9
+independent-metering,meter,141,141.1,external-wait,not-yet-issued,qa9
+independent-metering,qa-east,210,210.1,outside,returned,qa9
+independent-metering,qa-west,238,238.1,outside,returned,qa9
