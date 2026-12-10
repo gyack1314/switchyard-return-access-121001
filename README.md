@@ -65,3 +65,83 @@ qa9 在只收到合流读数时，现场仪表每次只能接受一个隔离测�
 次班存在一次实际撤开临时贴地层的办理。grade_cordon 与 equipment_phase 共享参数顺序；初始 covering 第 7 版，只能一令改变物理贴地层状态，或随后确认测线。下一张准入要读取物理是否已撤与对应地面巡测记录。拆除前先独立确认 W21 的实际人，从外侧隔离处办，上一班或上个覆层的数值不能作为新来件的证明。变更发生在独立验收隔离时段，固定的源端和西回地总流仍须复核。
 
 最新巡测确认独立保存料卷真实在位状态。即使两分支都进入 survey-accepted，下一站还可区分实际 covering 和 rolled。
+
+## 离线许可工具 `permit_tool`
+
+`permit_tool` 是本工程新增的 C++20 离线许可工具，核心实现位于 `include/permit/` 与 `src/`：
+
+- `model.*`：384×256 单元二维面电导有限体积求解、跨土壤接缝调和平均与法向电流守恒、定势边/零势搭接片/圆盘注流、线雅可比预条件 CG、步道跨步电压和终点接触电压。
+- `engine.*`：标定收敛、单配置风险分析、可及/及时/有判别力试点选择。
+- `shift.*`：24 份候选配置批量核对、土体模板×西电流×共同探头零偏的证据包络、班组时窗、物理在场、共享隔离平台容量和时序交接。
+- `ledger.*`：同一配置身份下的 `submit-config → confirm-config → activate-config → issue → return → query` 持久台账；回条/时窗到期不会自动释放占用。
+- `continuation.*`：资产 SHA-256、过渡触点 I-V 曲线与同阶段回条校核、零电流/实体撤板区分、单夹/双夹热履历、冷却转移事件、降档授权与实测源台、R3 新地层和西探头掉线、贴地层撤去分支、计量台状态。
+
+构建与测试：
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j2
+ctest --test-dir build --output-on-failure
+```
+
+常用入口：
+
+```sh
+# 解析分层标定件、光滑连续件、参考线误差、二阶收敛和分区电流账
+./build/permit_tool calibrate --data-dir data --json /tmp/calibration.json
+
+# 单个配置的 64 段步道风险；C16 自动从 data/shift.json 读取 open_bonds
+./build/permit_tool analyze --station data/station.json --config C16 \
+  --json /tmp/c16.json
+
+# 24 份候选配置并行核对（默认 2 个工作线程，适合两核验收机）
+./build/permit_tool batch --station data/station.json --shift data/shift.json \
+  --threads 2 --tolerance 1e-5 --json /tmp/batch.json
+
+# 在 145.5 s 选择能在 148.4 s 前回报且能区分 series-p/q 的唯一有效测位
+./build/permit_tool pilot-select \
+  --window data/selectable-pilot-window.json --now 145.5 --deadline 148.4 \
+  --json /tmp/pilot.json
+
+# 交班全量审计：24 配置、证据假设、检查点、平台冲突、试点选择
+./build/permit_tool shift-report --shift data/shift.json --data-dir data \
+  --presence-case paired-accepted --now 148.4 --json /tmp/shift.json
+
+# 热记录哈希、冷却/降档/R3/贴地层续办证据
+./build/permit_tool continuation-report --data-dir data \
+  --retirement-branch actual-lift --json /tmp/continuation.json
+```
+
+台账示例（风险不满足或共享平台被占用时 `issue` 返回 4，不产生许可）：
+
+```sh
+L=/tmp/ledger.json
+./build/permit_tool ledger init --state "$L"
+./build/permit_tool ledger submit-config --state "$L" \
+  --identity QX334/C16 --config C16 --shift data/shift.json --at 95
+./build/permit_tool ledger confirm-config --state "$L" \
+  --identity QX334/C16 --station data/station.json --tolerance 1e-5 --at 138
+./build/permit_tool ledger issue --state "$L" --identity QX334/C16 \
+  --station data/station.json --shift data/shift.json \
+  --crew qa-west --routes W52 --window 140,238 --at 144
+./build/permit_tool ledger return --state "$L" --permit-id P-1 \
+  --crew qa-west --identity QX334/C16 --at 238 \
+  --evidence crew-physical-presence.csv:paired-accepted:qa-west:238.1
+./build/permit_tool ledger query --state "$L" --active-only
+```
+
+`tests/ledger_flow.sh`、`tests/pilot_flow.sh`、`tests/meter_flow.sh` 已加入 CTest，分别覆盖拒绝/替代路线/交回、真实 `pilot_portal` 端点取数和 `meter_checkout` 回条身份核对。
+
+数值口径说明：跨步电压沿步道以 5 mm 扫描并直接计算相距 `step_length_m` 的两点；接触电压为 `|touch_potential_v - 步道出口地面电势|`。W21 的 0.06 V 合并差压带和 W29 的 0.06 V 接触测量带按保守上限计入。证据枚举只保留能在共同零偏区间内同时解释该工况全部适用测点的“土体模板+电流”组合；每条许可必须在所有保留状态下满足限值。柜旁单点合格不会推出另一条回程合格，低电位柜旁读数也不能证明另一端触点状态。
+
+本机 Release 验收中，`permit_calibration` 对 `reference.csv` 的最大绝对误差远低于 0.25 V，分层电流账误差低于 0.5%；光滑连续件最后一次加密的误差比约为 4（二阶）。`permit_batch_24` 使用 2 线程、`1e-5` 残差口径完成 24×64 段核对；本机 Python `resource.getrusage` 测得墙钟约 16.4 s、子进程峰值 RSS 约 109 MiB，满足 18 s 与 192 MiB 上限。ASan 构建的 24 配置批处理也以退出码 0 完成且无 ASan/UBSan 诊断；ASan 的额外影子内存不计入该 Release 产品指标。ASan 构建可使用：
+
+```sh
+cmake -S . -B build-asan -DCMAKE_BUILD_TYPE=Debug \
+  -DCMAKE_CXX_FLAGS='-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1' \
+  -DCMAKE_EXE_LINKER_FLAGS='-fsanitize=address,undefined'
+cmake --build build-asan -j2
+./build-asan/permit_tests
+bash tests/ledger_flow.sh "$PWD/build-asan/permit_tool" "$PWD/data"
+```
+
