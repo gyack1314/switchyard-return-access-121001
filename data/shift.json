@@ -739,7 +739,28 @@
       "hold_of_w29_stays_until_actual_return_for_same_permit": true,
       "next_follow_up_after_release_s": 208,
       "same_total_lead_zero_known_not_mechanical_removal": true,
-      "meaning": "Electrical opening and lifting the actual conductive pad are separately observed operations. If the reported mechanical status and calibrated field footprint contradict, hold the affected follow-up permit and retain other verifiable work."
+      "meaning": "Electrical opening and lifting the actual conductive pad are separately observed operations. If the reported mechanical status and calibrated field footprint contradict, hold the affected follow-up permit and retain other verifiable work.",
+      "actual_lease_checkout_fixture": {
+        "source": "meter_checkout",
+        "checkout_time_s": 154,
+        "effective_retest_at_s": 208,
+        "actual_return_alternatives": [
+          {
+            "at_s": 204.5,
+            "received_s": 204.6,
+            "permission": "qa9-w29-154",
+            "state": "returned"
+          },
+          {
+            "at_s": 211.1,
+            "received_s": 211.2,
+            "permission": "qa9-w29-154",
+            "state": "returned; still out at 208"
+          }
+        ],
+        "alternative_if_physical_lift_confirmed_before_checkout": "W29 not available; use a qualified supported different task if available",
+        "visit_only_after_crew_reaches_the_recorded_safe_hold_for_the_current_action": true
+      }
     }
   },
   "two_role_waiting_readbacks": "crew-physical-presence.csv"

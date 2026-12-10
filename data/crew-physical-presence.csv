@@ -14,3 +14,8 @@ independent-metering,qa-west,140,140.1,west-isolated-wait,exchange-v1,qa9
 independent-metering,meter,141,141.1,external-wait,not-yet-issued,qa9
 independent-metering,qa-east,210,210.1,outside,returned,qa9
 independent-metering,qa-west,238,238.1,outside,returned,qa9
+meter-returned,meter,154,154.1,W29,qa9-w29-154,qa9
+meter-returned,meter,204.5,204.6,instrument-desk,qa9-w29-154 returned,qa9
+meter-out-then-returned,meter,154,154.1,W29,qa9-w29-154,qa9
+meter-out-then-returned,meter,208,208.1,at-isolated-W29-exit,qa9-w29-154 still active,qa9
+meter-out-then-returned,meter,211.1,211.2,instrument-desk,qa9-w29-154 returned,qa9

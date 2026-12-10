@@ -9,3 +9,6 @@ add_test(NAME curve_2 COMMAND inspect_curve "${CMAKE_CURRENT_SOURCE_DIR}/data/re
 add_executable(equipment_phase tools/equipment_phase.cpp)
 target_compile_features(equipment_phase PRIVATE cxx_std_20)
 target_compile_options(equipment_phase PRIVATE -Wall -Wextra -Wpedantic)
+add_executable(meter_checkout tools/meter_checkout.cpp)
+target_compile_features(meter_checkout PRIVATE cxx_std_20)
+target_compile_options(meter_checkout PRIVATE -Wall -Wextra -Wpedantic)
