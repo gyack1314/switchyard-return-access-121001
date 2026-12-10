@@ -528,5 +528,23 @@
     "failure_keeps_existing_permits_and_only_authorizes_currently_confirmed independent work": true,
     "authorized_transition_exports_can_activate_only_on_same_actual_configuration": true,
     "other_pads_have_fixed_contract": "normal pad state applies to all other pads during transient"
+  },
+  "thermal_contact_calibration": {
+    "known_nonlinear_contact_hypotheses": [
+      "seated-contact",
+      "weak-film"
+    ],
+    "why_prior_low_amp_insufficient": "continuity tester operates only up to 1.5 A; weak surface film appears later when loaded",
+    "conditions": {
+      "valid_bench_generation": "probe-h5",
+      "tested_circuit": "x-lot-4",
+      "keep_contact_rights_while_uncertain": true
+    },
+    "linear_response_outside_the_contact_curves": "ground directions and matching different sources occur in the same safety evaluation",
+    "stale_case_from_different_site_side": {
+      "reported_s": 147,
+      "tag": "probe-h4",
+      "site": "cell-outer"
+    }
   }
 }
