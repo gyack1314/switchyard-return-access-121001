@@ -2,8 +2,8 @@ case,run,site,observed_s,arrived_s,volts,band_v,stage,record
 series-p,qa9-test-b,fenced-north,146.5,147.1,9.18,0.08,D14,selected-probe-only
 series-p,qa9-test-b,fenced-outer,147,148,7.525,0.1,D14,selected-probe-only
 series-p,qa9-test-b,meter-cabinet,148,148.3,24.54,0.2,D14,selected-probe-only
-series-p,qa9-test-b,east-rail,148.5,149.6,6.63,0.25,D14,selected-probe-only
+series-p,qa9-test-b,east-rail,148.5,149.6,7.40,0.25,D14,selected-probe-only
 series-q,qa9-test-b,fenced-north,146.5,147.1,9.18,0.08,D14,selected-probe-only
 series-q,qa9-test-b,fenced-outer,147,148,8.289,0.1,D14,selected-probe-only
 series-q,qa9-test-b,meter-cabinet,148,148.3,22.83,0.2,D14,selected-probe-only
-series-q,qa9-test-b,east-rail,148.5,149.6,2.34,0.25,D14,selected-probe-only
+series-q,qa9-test-b,east-rail,148.5,149.6,1.41,0.25,D14,selected-probe-only
