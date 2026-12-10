@@ -420,7 +420,29 @@
       ]
     ],
     "uses_received_actual_intermediate_current": true,
-    "hold_exchange_quote_until_current_version": "both safety and other shared hold"
+    "hold_exchange_quote_until_current_version": "both safety and other shared hold",
+    "physical_paths": [
+      [
+        "BASE",
+        "C01",
+        "T16",
+        "C16"
+      ],
+      [
+        "BASE",
+        "T14",
+        "C14",
+        "C16"
+      ],
+      [
+        "BASE",
+        "T14",
+        "T16",
+        "C16"
+      ]
+    ],
+    "step_two_means_next_device_step_in_readback_order": true,
+    "stage_effective_after_acknowledged_or_raw_independent_readback": true
   },
   "new_exchange_events": [
     {
@@ -460,7 +482,6 @@
   ],
   "intermediate_field_correction": {
     "active_probe_late_s": 148,
-    "trusted_field_report_live_at_s": 144,
     "pilot_measurement_before_active_switch": true,
     "pilot_location_m": [
       27,
@@ -478,12 +499,13 @@
     ],
     "allow_only_after_released_independent_physical_step": true,
     "calibrated_cabinet_reading_v": 25.68,
-    "cabinet_abs_v_band": 0.15
+    "cabinet_abs_v_band": 0.15,
+    "pilot_sensor_file": "shared-site-pilots.csv"
   },
   "actual_stage_events": [
     {
       "t_s": 144,
-      "physical": "one selected pad opens; preceding permit matched"
+      "physical": "electrical endpoint accepts first cut or protected temporary contact; plans do not move a clamp"
     },
     {
       "t_s": 148,
@@ -495,7 +517,7 @@
     },
     {
       "t_s": 151,
-      "physical": "request second pad, review active routes and meter lease"
+      "physical": "request next switching movement under existing signed retreat and valid meter occupancy"
     },
     {
       "t_s": 208,
@@ -527,7 +549,35 @@
     "site_calibration_observations": "bond-branch-readbacks.csv",
     "failure_keeps_existing_permits_and_only_authorizes_currently_confirmed independent work": true,
     "authorized_transition_exports_can_activate_only_on_same_actual_configuration": true,
-    "other_pads_have_fixed_contract": "normal pad state applies to all other pads during transient"
+    "other_pads_have_fixed_contract": "normal pad state applies to all other pads during transient",
+    "physical_stage_table": {
+      "T14": {
+        "normal_open_bonds": [],
+        "temporary_pad": "1",
+        "operating_west_a": 175
+      },
+      "T16": {
+        "normal_open_bonds": [
+          "4"
+        ],
+        "temporary_pad": "1",
+        "operating_west_a": 175
+      },
+      "C14": {
+        "normal_open_bonds": [
+          "1"
+        ],
+        "temporary_pad": null
+      },
+      "C16": {
+        "normal_open_bonds": [
+          "1",
+          "4"
+        ],
+        "temporary_pad": null
+      }
+    },
+    "safety": "Teams awaiting confirmation shall be physically at signed isolated waiting points before pad 1 goes into a still-unqualified transitional clamp. Occupied return routes already verified through that stage may continue."
   },
   "thermal_contact_calibration": {
     "known_nonlinear_contact_hypotheses": [
@@ -546,5 +596,10 @@
       "tag": "probe-h4",
       "site": "cell-outer"
     }
+  },
+  "actual_base_id": "BASE",
+  "contact_repaired_hold": {
+    "after_actual_contact_update": "Next step may be filed only after checking all remaining shared pilot states and live instrument lease",
+    "physical_contact_revision_keeps_metrology_separate": true
   }
 }

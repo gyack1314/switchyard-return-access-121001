@@ -1234,33 +1234,48 @@
     ]
   },
   "sites_same_switch_stage": {
-    "zone-map": "two neighboring current injection areas separated by soil grade and contact pad; switch authorizations may be issued only from actually verified total-electrical work zone",
-    "possible_soil_cross_breaks_m": [
-      31.1,
-      48.3
+    "site_family_file": "shared-site-pilots.csv",
+    "allowed_conductivity_templates": {
+      "dry": [
+        1,
+        1,
+        1
+      ],
+      "damp-middle": [
+        1,
+        1.26,
+        1
+      ],
+      "west-light": [
+        0.97,
+        1.02,
+        1.01
+      ],
+      "west-heavy": [
+        1.03,
+        0.98,
+        0.99
+      ]
+    },
+    "west_source_currents_a": {
+      "C16": [
+        152.625,
+        165
+      ],
+      "T14": [
+        175
+      ],
+      "T16": [
+        175
+      ]
+    },
+    "source_and_soil_scope": "All assignments for each declared pilot are paired with the same site template. Meter zero offset is shared across voltage pilots on the same revision. Uncertainty of each reading is separate from the common offset.",
+    "voltage_probe_zero_offset_v": [
+      -0.025,
+      0.025
     ],
-    "contact_cable_partial": "pad-power regime by instrument observation, not ideal conductor to fixed ground",
-    "settled_parameters_prior": {
-      "conductivity_multipliers_by_region": [
-        [
-          0.87,
-          1.13
-        ],
-        [
-          0.8,
-          1.2
-        ],
-        [
-          0.9,
-          1.1
-        ]
-      ],
-      "west_source_calibration_current_a": [
-        150,
-        176
-      ],
-      "two_probe_bias_bound_v": 0.07,
-      "field_qualified_only_if_support_by_both_pilot_measurements": true
-    }
+    "site_qualified_only_on_all_present_applicable_pilots": true,
+    "w21_independent_combined_qualification_band_v": 0.06,
+    "safety_limits_include_the_declared_local_differential_uncertainty": true
   }
 }

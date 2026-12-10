@@ -8,7 +8,7 @@ int main(int argc,char** argv) {
   if(argc<3)return 2;
   try{
     const std::filesystem::path p=argv[1];
-    std::string phase="C00", handoff="-";
+    std::string phase="BASE", handoff="-";
     int version=1;
     std::ifstream reader(p);
     if(reader&&!(reader>>phase>>version>>handoff))return 3;
@@ -24,8 +24,10 @@ int main(int argc,char** argv) {
     }
     if(std::stoi(argv[5])!=version)return 9;
     if(std::stoi(argv[6])!=version+1)return 9;
-    const bool supported=(phase=="C00"&&(desired=="C01"||desired=="C14")) ||
-      ((phase=="C01"||phase=="C14") && desired=="C16");
+    const bool supported = (phase=="BASE" && (desired=="C01" || desired=="T14"))
+        || (phase=="T14" && (desired=="T16" || desired=="C14"))
+        || (phase=="C01" && desired=="T16")
+        || ((phase=="T16" || phase=="C14") && desired=="C16");
     if(!supported)return 8;
     if(physical=="stayed")return 75;
     if(physical!="moved"&&physical!="moved-no-reply")return 2;

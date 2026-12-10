@@ -38,4 +38,6 @@ ctest --test-dir build --output-on-failure
 ./build/equipment_phase switch-state read
 ./build/equipment_phase switch-state change C01 action-1 1 2 moved
 ```
-最后参数为独立操动示例，moved-no-reply 表示设备确实执行而回条丢失，stayed 表示设备没有移位。两者均返回 75，可另行读取真实阶段。创建文件前状态是 C00、阶段 1；命令只允许一步拆接。
+最后参数为独立操动示例，moved-no-reply 表示设备确实执行而回条丢失，stayed 表示设备没有移位。两者均返回 75，可另行读取真实阶段。创建文件前状态是 BASE、阶段 1；命令只允许一步拆接。
+
+拆开 1 号片期间可能保留临时接地夹。T14/T16 为暂接夹实际存在时的状态，C14/C16 为已撤下它的状态。固定测线资料含多个同一土层模板、一致的仪表校零误差和负荷档位，不能挑选各处分别偏好的模型拼成一份许可。W21 e 路段局部差压另有 0.06 V 合并读数误差；0.25 V 是独立全线路标定指标。
