@@ -232,11 +232,11 @@
       "protection_windows_s": {
         "ordinary": [
           140,
-          184
+          210
         ],
         "alternates": [
-          154,
-          199
+          144,
+          210
         ]
       },
       "completed_checks_at_before_switch": [
@@ -269,11 +269,11 @@
       "protection_windows_s": {
         "ordinary": [
           140,
-          184
+          238
         ],
         "alternates": [
-          154,
-          199
+          144,
+          238
         ]
       },
       "completed_checks_at_before_switch": [
@@ -284,10 +284,6 @@
     {
       "crew": "meter",
       "entry": "W00",
-      "check": [
-        "W10",
-        "W41"
-      ],
       "valid_return_sets": [
         [
           "W10",
@@ -318,7 +314,37 @@
         211,
         244
       ],
-      "late_possible_after_old_clear_s": 211
+      "late_possible_after_old_clear_s": 211,
+      "interchangeable_methods": [
+        {
+          "id": "insulated-meter",
+          "measurement": [
+            "W41"
+          ],
+          "retreat": [
+            "W41",
+            "W11"
+          ],
+          "available_s": [
+            132,
+            205
+          ]
+        },
+        {
+          "id": "carry-out-measurement",
+          "measurement": [
+            "W10"
+          ],
+          "retreat": [
+            "W10",
+            "W00"
+          ],
+          "available_s": [
+            211,
+            244
+          ]
+        }
+      ]
     }
   ],
   "events": [
@@ -377,12 +403,23 @@
     "earliest_s": 144,
     "paired_exchange_valid_s": [
       137,
-      144
+      145
     ],
     "requires_both_ack": "exchange-v1",
     "update_id": "QX334",
     "keep_old_if_pending_or_rejected": true,
-    "meter_can_request_with_any_complete_route": true
+    "meter_can_request_with_any_complete_route": true,
+    "one_bond_event_options": [
+      [
+        "4",
+        "1"
+      ],
+      [
+        "1",
+        "4"
+      ]
+    ],
+    "uses_received_actual_intermediate_current": true
   },
   "new_exchange_events": [
     {
@@ -418,6 +455,60 @@
     {
       "s": 211,
       "action": "request-supported-meter-after-return"
+    }
+  ],
+  "intermediate_field_correction": {
+    "active_probe_late_s": 148,
+    "trusted_field_report_live_at_s": 144,
+    "pilot_measurement_before_active_switch": true,
+    "pilot_location_m": [
+      27,
+      46
+    ],
+    "reference_method": "fenced scaled low-energy pilot; pass observations converted to specified operating current at declared model range",
+    "candidate_current_estimates_a": [
+      152.625,
+      165.0
+    ],
+    "uncertainty_a_after_report": 1,
+    "next_command_window_s": [
+      151,
+      170
+    ],
+    "allow_only_after_released_independent_physical_step": true
+  },
+  "actual_stage_events": [
+    {
+      "t_s": 144,
+      "physical": "one selected pad opens; preceding permit matched"
+    },
+    {
+      "t_s": 148,
+      "physical": "qualified current-circuit witness",
+      "confirmation_scenarios": [
+        "same-stage",
+        "prior-stage"
+      ]
+    },
+    {
+      "t_s": 151,
+      "physical": "request second pad, review active routes and meter lease"
+    },
+    {
+      "t_s": 208,
+      "physical": "inspect meter has not yet returned station case"
+    },
+    {
+      "t_s": 210,
+      "physical": "East actual return"
+    },
+    {
+      "t_s": 211,
+      "physical": "Meter next-step request, alternative actual eligible method"
+    },
+    {
+      "t_s": 238,
+      "physical": "West actual return"
     }
   ]
 }

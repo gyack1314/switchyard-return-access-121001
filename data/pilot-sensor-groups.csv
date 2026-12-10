@@ -1,0 +1,5 @@
+group,config,physical_s,received_s,circuit,x_m,y_m,value_v,tolerance_v
+cabinet-unresolved-a,C16,139,141,pilot-a,57,41.1,25.76,0.12
+remote-witness-a,C16,142.5,148,pilot-a,27,46,8.157,0.1
+remote-witness-b,C16,142.5,148,pilot-b,27,46,7.832,0.1
+remote-witness-expired,C01,111,148,pilot-old,27,46,7.832,0.1
