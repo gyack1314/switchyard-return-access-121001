@@ -24,5 +24,7 @@
   "received_samples": "grade-lot-r3-measurements.csv",
   "curve_asset": "grade-lot-r3-coupons.csv",
   "late_candidate_rule": "Table provides bounds for the locally controlled field audit, not continuous proof for unrelated locations. Unidentified tag or unconfirmed bounds keep the new W21 permit waiting, while W41 and old unassociated records retain their own qualifications.",
-  "performance_cases": "Both grades are audited as part of the same 24 candidate/64 walk offline load. Full accuracy is required wherever the boundary of a signed decision has not otherwise been certified; reused qualified bounds are accepted where they settle the required measurements and the route."
+  "performance_cases": "Both grades are audited as part of the same 24 candidate/64 walk offline load. Full accuracy is required wherever the boundary of a signed decision has not otherwise been certified; reused qualified bounds are accepted where they settle the required measurements and the route.",
+  "geometry_reference": "For this independently surveyed panel, the grade includes its thin aligned edge contacts whenever a measuring flux crossing has one side immediately inside the rectangle. Contact width is within the calibration registration on the nominal 384×256 survey.",
+  "final_current_source_note": "300.2 authority marker asks the software to read current actual source_level. Ampere readings from 303.8 are independent audit of the grade-r3 case only. Neither an authorization request nor a survey after the decision proves an earlier movement."
 }

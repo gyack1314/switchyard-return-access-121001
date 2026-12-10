@@ -12,3 +12,7 @@ r3-limiter-stayed,metal-east,potential,3.6648,V,0.02,303.5,303.8,307,paired-cool
 r3-limiter-stayed,near-insulated-28-25.8,potential,17.08,V,0.1,303.5,303.8,307,paired-cooling-9-grade-r3
 r3-limiter-stayed,outer-insulated-27-46,potential,8.08,V,0.11,303.5,303.8,307,paired-cooling-9-grade-r3
 foreign,near-insulated-28-25.8,potential,16.24,V,0.1,300,303.8,307,prior-grade-lot-2
+r3-limiter-accepted,metal-west-return,current,16.77,A,0.44,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-accepted,metal-east-return,current,27.92,A,0.44,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,metal-west-return,current,17.73,A,0.44,303.5,303.8,307,paired-cooling-9-grade-r3
+r3-limiter-stayed,metal-east-return,current,28.05,A,0.44,303.5,303.8,307,paired-cooling-9-grade-r3
