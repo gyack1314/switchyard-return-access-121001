@@ -1,10 +1,6 @@
 case,stage,circuit,sensor,observed_s,received_s,quantity,measurement,unit,absolute_error
 series-p,D14,joint-qa9,combined,144.5,145,total-earth-branch,49.0,A,0.4
-series-p,D14,joint-qa9,east-rail,147,148,east-earth-branch,5.65,A,0.2
-series-p,D14,joint-qa9,remote-27-46,147,148,ground-voltage,7.525,V,0.1
 series-q,D14,joint-qa9,combined,144.5,145,total-earth-branch,49.0,A,0.4
-series-q,D14,joint-qa9,east-rail,147,148,east-earth-branch,41.2,A,0.35
-series-q,D14,joint-qa9,remote-27-46,147,148,ground-voltage,8.289,V,0.1
 foreign,T14,x-lot-4,east-rail,130,148,east-earth-branch,41.2,A,0.35
 paired-reference,D14,joint-qa9,combined,144.5,145,total-earth-branch,83.8,A,0.4
 paired-reference,D14,joint-qa9,east-rail,147,148,east-earth-branch,40.82,A,0.35
