@@ -54,10 +54,13 @@
     280,
     288
   ],
-  "standby_w21_after_shutdown_s": [
-    304,
-    312
-  ],
+  "standby_w21_after_shutdown_s": {
+    "window": [
+      304,
+      312
+    ],
+    "meaning": "requested standby only, no verified insulation or load-cut evidence; cannot authorize automatically"
+  },
   "safe_hold": "Retain physically occupied prior path rights. The new W21 operator starts outside the hazardous route and can use an independently signed isolated waiting area. Deadline does not force an unsafe grant.",
   "device": "cooling_loop. While old socket still shows the opposite activity, use both receipt and observed history. Predicted post-change case is only applicable after requested cooling has actually been effected.",
   "authentic_thermal_handoff_required": "Cold resumed operation at 279 has no full earlier trace. Accept only same clamp surface/interior attachment (or independent backup profiles supported by its two measured points), verified prior settings and currently actual cooling right. Mixed current-clamp vs prior heating footprint from another can only leave independently verifiable unaffected route permissions live.",
