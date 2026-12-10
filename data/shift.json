@@ -419,7 +419,8 @@
         "4"
       ]
     ],
-    "uses_received_actual_intermediate_current": true
+    "uses_received_actual_intermediate_current": true,
+    "hold_exchange_quote_until_current_version": "both safety and other shared hold"
   },
   "new_exchange_events": [
     {
@@ -475,7 +476,9 @@
       151,
       170
     ],
-    "allow_only_after_released_independent_physical_step": true
+    "allow_only_after_released_independent_physical_step": true,
+    "calibrated_cabinet_reading_v": 25.68,
+    "cabinet_abs_v_band": 0.15
   },
   "actual_stage_events": [
     {
@@ -510,5 +513,20 @@
       "t_s": 238,
       "physical": "West actual return"
     }
-  ]
+  ],
+  "transitional_contact": {
+    "pad": "1",
+    "phase_current_west_a": 175,
+    "other_operating_current_west_a": 165,
+    "active_until_positive_bond_readback": true,
+    "physical_eligible_contact_families": [
+      "seated-contact",
+      "weak-film"
+    ],
+    "signed_observations": "bond-bench-observations.csv",
+    "site_calibration_observations": "bond-branch-readbacks.csv",
+    "failure_keeps_existing_permits_and_only_authorizes_currently_confirmed independent work": true,
+    "authorized_transition_exports_can_activate_only_on_same_actual_configuration": true,
+    "other_pads_have_fixed_contract": "normal pad state applies to all other pads during transient"
+  }
 }

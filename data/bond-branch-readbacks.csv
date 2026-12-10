@@ -1,0 +1,6 @@
+case,actual_contact_observation_s,received_s,active_pad,test_circuit_rev,current_a,abs_tolerance_a,routed_case
+latched-new,144,148,1,x-lot-4,90.02,2,pad4-still-closed
+latched-new,149,150,1,x-lot-5,90.45,2,pad4-actually-open
+weak-contact,144,148,1,x-lot-4,1.468,0.1,pad4-still-closed
+weak-contact,149,150,1,x-lot-5,1.476,0.1,pad4-actually-open
+expired-contact,115,148,1,x-lot-3,1.468,0.1,old-pilot

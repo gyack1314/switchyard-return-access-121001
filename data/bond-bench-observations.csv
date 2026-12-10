@@ -1,0 +1,7 @@
+setup,term_voltage_v,measured_current_a,current_abs_error_a,condition
+seated-contact,2,21.98,0.04,isolated bounded passive bench
+seated-contact,10,82.481,0.04,isolated bounded passive bench
+seated-contact,20,135.407,0.04,isolated bounded passive bench
+weak-film,2,0.133,0.04,isolated bounded passive bench
+weak-film,10,0.652,0.04,isolated bounded passive bench
+weak-film,20,1.279,0.04,isolated bounded passive bench
