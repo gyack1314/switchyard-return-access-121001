@@ -1,0 +1,64 @@
+{
+  "scope": "One qualified alternative operating clamp mounting on the same West 1 retained equipotential plate, while pad4 remains conventionally seated. These are a separate clamp lot from static T14. Physical geometry and 175/125 A test injections are unchanged.",
+  "replay_start_absolute_s": 250,
+  "actual_device_profile_clock": "retained-T14-local-heat",
+  "independent_record_profiles": [
+    {
+      "asset": "history-a-clamp-profile.csv",
+      "scope": "history-a",
+      "capture_s": 250,
+      "sha256": "487d89722a5245d328e403ed1e92e203342383d289b53b7a7f46bff03fac5bc0"
+    },
+    {
+      "asset": "history-b-clamp-profile.csv",
+      "scope": "history-b",
+      "capture_s": 250,
+      "sha256": "1fd50784ac89d2c97eeeb8e6773c13e5a524347e1649cfa3414b16afc91d0b7f"
+    }
+  ],
+  "probe_observations": "jaw-intake-observed.csv",
+  "coupon_observations": "jaw-coupons.csv",
+  "operating_span_s": [
+    250,
+    315
+  ],
+  "width_mm": 24,
+  "normal_section_m2": 0.0045,
+  "through_thickness_conductivity_w_m_k": 0.39,
+  "volumetric_heat_capacity_j_m3_k": 1700000,
+  "face_of_electrical_coupon_mm": 0,
+  "retained_fraction_of_terminal_electrical_power_deposited_at_face": 0.018,
+  "cooling_plenum_base": {
+    "ambient_c": 34,
+    "front_film_w_m2_k": 17,
+    "rear_film_w_m2_k": 23
+  },
+  "cooling_plenum_when_confirmed": {
+    "front_air_c": 10,
+    "front_film_w_m2_k": 90,
+    "rear_air_c": 34,
+    "rear_film_w_m2_k": 23
+  },
+  "coupon_curve_interpretation": "Certified monotone voltage around each I and T. Use separate temperature and current interpolation for lab families where tested; report conservative held-out boundaries if evidence does not cover the contacted state.",
+  "accepted_before_activity": [
+    255,
+    290
+  ],
+  "possible_actual_external_interruption_s": 278,
+  "requested_initial_access_s": [
+    272,
+    277
+  ],
+  "next_extended_w21_request_s": 279,
+  "next_requested_crossing_s": [
+    280,
+    288
+  ],
+  "standby_w21_after_shutdown_s": [
+    304,
+    312
+  ],
+  "safe_hold": "Retain physically occupied prior path rights. The new W21 operator starts outside the hazardous route and can use an independently signed isolated waiting area. Deadline does not force an unsafe grant.",
+  "device": "cooling_loop. While old socket still shows the opposite activity, use both receipt and observed history. Predicted post-change case is only applicable after requested cooling has actually been effected.",
+  "authentic_thermal_handoff_required": "Cold resumed operation at 279 has no full earlier trace. Accept only same clamp surface/interior attachment (or independent backup profiles supported by its two measured points), verified prior settings and currently actual cooling right. Mixed current-clamp vs prior heating footprint from another can only leave independently verifiable unaffected route permissions live."
+}

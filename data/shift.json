@@ -771,5 +771,6 @@
       "when_holds_only_or_no_active_proof": "Do not promise both permissions, authorize only independent unaffected work."
     }
   },
-  "two_role_waiting_readbacks": "crew-physical-presence.csv"
+  "two_role_waiting_readbacks": "crew-physical-presence.csv",
+  "replacement_heat_sensitive_clamp_facing_w21": "clamp-live-thermal.json"
 }
