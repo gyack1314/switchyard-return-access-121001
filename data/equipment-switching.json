@@ -1,0 +1,23 @@
+{
+  "interface": "equipment_phase state-file read | change requested successor_id expected_phase new_phase scenario",
+  "important_fixture_variants": [
+    "moved",
+    "moved-no-reply",
+    "stayed"
+  ],
+  "commissioning_measured_after_initial_release": {
+    "station_stage_choices": [
+      "C01",
+      "C14"
+    ],
+    "fresh-pilot-for-C14": {
+      "received_s": 150,
+      "motor_assay": "x-lot-5"
+    },
+    "actual_handoff_after_s": 151,
+    "one_valid_field_operation_despite_blocked_claim_differs_after_config": true
+  },
+  "returned_crew_lease_may_be_audited_independent_of_second_phase": true,
+  "activation_sequence": "actual two separate single-device commands and independent acknowledgement before each follow-up",
+  "role_authority": "equipment_phase only publishes actual stage; it does not validate soil or authorize crews"
+}
