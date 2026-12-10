@@ -60,5 +60,53 @@
   ],
   "safe_hold": "Retain physically occupied prior path rights. The new W21 operator starts outside the hazardous route and can use an independently signed isolated waiting area. Deadline does not force an unsafe grant.",
   "device": "cooling_loop. While old socket still shows the opposite activity, use both receipt and observed history. Predicted post-change case is only applicable after requested cooling has actually been effected.",
-  "authentic_thermal_handoff_required": "Cold resumed operation at 279 has no full earlier trace. Accept only same clamp surface/interior attachment (or independent backup profiles supported by its two measured points), verified prior settings and currently actual cooling right. Mixed current-clamp vs prior heating footprint from another can only leave independently verifiable unaffected route permissions live."
+  "authentic_thermal_handoff_required": "Cold resumed operation at 279 has no full earlier trace. Accept only same clamp surface/interior attachment (or independent backup profiles supported by its two measured points), verified prior settings and currently actual cooling right. Mixed current-clamp vs prior heating footprint from another can only leave independently verifiable unaffected route permissions live.",
+  "relay_contract": {
+    "cool_at_s": 255,
+    "contract_through_s": 290,
+    "interruption_possible_s": 278,
+    "actual_accepted_order_readable_at_s": 278.2,
+    "request_extension_s": 279,
+    "apparent-interruption-or-equipment-holds": "Both hardware responses time out. New owner must read actual phase and current clamp certificate at 279. Original access from 272 to 277 is complete and is not backdated. Hot clamp with stopped cooling cannot inherit previous proof for 280–288. Meter already safe on an unaffected certified corridor remains readable."
+  },
+  "retained_cold_start_s": 277,
+  "thermal_attachment_receive_s": 278.4,
+  "valid_attachment_site_lot": "replace-h14-same-clamp",
+  "signed_cutover_manifest": [
+    {
+      "file": "history-a-t277-cells.csv",
+      "sha256": "fafa3d1eff52e31ef9984b38ed4f68cc11ea5b04f304c761afb89ea102160d5f",
+      "history": "history-a",
+      "effective_s": 277,
+      "received_s": 278.4,
+      "lot": "replace-h14-same-clamp",
+      "same_prior_accepted_cooling_since_s": 255,
+      "loaded_from": "raw independent captive temperature reader",
+      "certificate": "source-qualified thickness temperatures from same clamp; cooling relay status is separate"
+    },
+    {
+      "file": "history-b-t277-cells.csv",
+      "sha256": "10d240202874bbf75785582c8cb34ed20588cbc6e1b2104777bfc23324ad20be",
+      "history": "history-b",
+      "effective_s": 277,
+      "received_s": 278.4,
+      "lot": "replace-h14-same-clamp",
+      "same_prior_accepted_cooling_since_s": 255,
+      "loaded_from": "raw independent captive temperature reader",
+      "certificate": "source-qualified thickness temperatures from same clamp; cooling relay status is separate"
+    }
+  ],
+  "forged_or_mismatched_attachment_fixture": {
+    "receive_s": 278.4,
+    "profile_available": "history-b-t277-cells.csv",
+    "quoted_lot": "older-clamp-lot",
+    "current_cooling_source": "actual retained-T14-local-heat fixture",
+    "separately_retained_right": [
+      "existing-meter-proof-on-unaffected-corridor",
+      "completed-w21-272-277"
+    ],
+    "missing_archive_before_277_is_real": true
+  },
+  "faces_interpretation": "A calibration sample labeled near-clamp-face is at the first external material film, front surface; initial observations at 0 and 24mm both 42 C. Restart cell averages use the stated depth widths.",
+  "qualified_from_setup_only_when_physical_limits_hold": "If extension cannot be signed, offer W35/W43 only according to the actual held-route requirements or leave the new affected request pending. Existing unrelated W41 valid on this branch if present. Do not route a person toward W21 to gather evidence before it is protected."
 }
