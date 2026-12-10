@@ -1,0 +1,14 @@
+branch,record,physical_s,received_s,quantity,location,reading,error,unit,scope
+actual-lift,grade-lift-a8,308.1,308.25,applied-current,source-west,175,0.3,A,rolled
+actual-lift,grade-lift-a8,308.1,308.25,applied-current,source-east,125,0.3,A,rolled
+actual-lift,grade-lift-a8,308.1,308.25,held-potential,metal-east,3.6648,0.02,V,rolled
+actual-lift,grade-lift-a8,308.1,308.25,total-return-current,metal-west-return,17.73,0.44,A,rolled
+actual-lift,grade-lift-a8,308.1,308.25,potential,near-insulated-28-25.8,16.71,0.1,V,rolled
+actual-lift,grade-lift-a8,308.1,308.25,potential,outer-insulated-27-46,8.11,0.11,V,rolled
+physical-stay,grade-stay-a7,308.1,308.25,applied-current,source-west,175,0.3,A,covering
+physical-stay,grade-stay-a7,308.1,308.25,applied-current,source-east,125,0.3,A,covering
+physical-stay,grade-stay-a7,308.1,308.25,held-potential,metal-east,3.6648,0.02,V,covering
+physical-stay,grade-stay-a7,308.1,308.25,total-return-current,metal-west-return,17.73,0.44,A,covering
+physical-stay,grade-stay-a7,308.1,308.25,potential,near-insulated-28-25.8,17.08,0.1,V,covering
+physical-stay,grade-stay-a7,308.1,308.25,potential,outer-insulated-27-46,8.08,0.11,V,covering
+stale-after-lift,grade-prior-a7,303.5,308.25,potential,near-insulated-28-25.8,17.08,0.1,V,old-stage

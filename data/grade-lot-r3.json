@@ -34,5 +34,18 @@
     "business_case": "Same final issued action and route request. Wrong-lot West tap cannot be a new value even if it arrives before it. If the newly calibrated total lead meter is also missing, a signed route not supported by the remaining data must wait.",
     "qualified_fixture_closure": "Reduces into separate local loss replay of current R3, not a new site or change to the public load. Correct positive/negative follows the same accepted/rejected source withdrawal and evidence clock.",
     "actual_input_availability_at_s": 303.8
+  },
+  "requested_mat_removal_after_audit": {
+    "lot": "paired-cooling-9-grade-r3",
+    "at_s": 306.2,
+    "mechanical_terminal": "grade_cordon",
+    "request_lift_s": 307.2,
+    "lift_must_use_isolated_entry": true,
+    "decision_precondition": "No subject may still occupy the affected W21 access zone unless handed back into the known isolated holding point in this replay. Keep W41 independent if it is certified for both applied surfaces.",
+    "still_covering": "covering, initial revision 7; use the active graded coupon law at the same coordinates.",
+    "actually_rolled_back": "rolled, revision 8; an isolated material handling crew has lifted the blanket from the marked rectangle without changing the below-grade pad arrangement. Use the native measured soil in that rectangle. Keep current constraints and unchanged East voltage from same late audit, with West lead regulated through the same reference pickup.",
+    "independent_field_receipt": "Grade lift supervisor current card arrives at 308.25, grade-retirement-live-readbacks.csv.",
+    "apply_only_after": "Apply correct actual material/configuration and its associated late current card to the next incoming request W21 [309,313). A late or previous-state sample does not protect the new route. Attempt and certificate can be independently retried. Keep existing W41 valid if still supported, and retain completed records.",
+    "notes": "R3 material step operates under a fenced offline plant replay. No production installation advice is required."
   }
 }
