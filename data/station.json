@@ -622,10 +622,11 @@
           56.699999999999996
         ]
       ],
-      "touch_potential_v": 36,
+      "touch_potential_v": 35.9,
       "max_step_v": 4.0,
       "max_touch_v": 24.0,
-      "step_length_m": 1.0
+      "step_length_m": 1.0,
+      "touch_measurement_band_v": 0.06
     },
     {
       "id": "W30",

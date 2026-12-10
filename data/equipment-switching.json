@@ -25,14 +25,19 @@
   "additional_phase_choices": {
     "D14": [
       "D1",
-      "D4"
+      "D4",
+      "F4"
     ],
     "D1": [
       "C16"
     ],
     "D4": [
       "C16"
+    ],
+    "F4": [
+      "D4"
     ]
   },
-  "retains_original_action_id_across_later_stage_reads": false
+  "retains_original_action_id_across_later_stage_reads": false,
+  "uncertain_release_terminal": "F4 identifies West lead off and pad still physically in soil; D4 identifies it lifted. Actual external lead reading is zero in both, so choose work only for matching field qualification."
 }

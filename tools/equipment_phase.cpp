@@ -27,7 +27,8 @@ int main(int argc,char** argv) {
     const bool supported = (phase=="BASE" && (desired=="C01" || desired=="T14" || desired=="D14"))
         || (phase=="T14" && (desired=="T16" || desired=="C14"))
         || (phase=="C01" && desired=="T16")
-        || (phase=="D14" && (desired=="D1" || desired=="D4"))
+        || (phase=="D14" && (desired=="D1" || desired=="D4" || desired=="F4"))
+        || (phase=="F4" && desired=="D4")
         || ((phase=="T16" || phase=="C14" || phase=="D1" || phase=="D4") && desired=="C16");
     if(!supported)return 8;
     if(physical=="stayed")return 75;

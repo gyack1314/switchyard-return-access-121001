@@ -1,0 +1,9 @@
+case,phase,physical_s,received_s,revision,sensor,x_m,y_m,quantity,value,unit,abs_error
+retains-west,D1,153,153.2,qa9-west-after-4,west-lead,24,25,lead-current,43.16,A,0.26
+retains-east,D4,153,153.2,qa9-east-after-1,east-lead,57,26,lead-current,41.17,A,0.35
+floating-west,F4,153,153.2,qa9-floating-west,west-lead,24,25,lead-current,0,A,0.02
+floating-west,F4,153,153.2,qa9-floating-west,safe-survey,20,24,voltage,14.25,V,0.2
+lifted-west,D4,153,153.2,qa9-east-after-1,west-lead,24,25,lead-current,0,A,0.02
+lifted-west,D4,153,153.2,qa9-east-after-1,safe-survey,20,24,voltage,15.45,V,0.2
+late-float,F4,153,154.4,qa9-floating-west,safe-survey,20,24,voltage,14.25,V,0.2
+foreign,C14,150,153.2,qa-prior-31,safe-survey,20,24,voltage,14.25,V,0.2

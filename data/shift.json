@@ -292,6 +292,10 @@
         [
           "W41",
           "W11"
+        ],
+        [
+          "W29",
+          "W11"
         ]
       ],
       "window_s": [
@@ -343,6 +347,21 @@
             211,
             244
           ]
+        },
+        {
+          "id": "floating-pad-check",
+          "measurement": [
+            "W29"
+          ],
+          "retreat": [
+            "W29",
+            "W11"
+          ],
+          "available_s": [
+            154,
+            205
+          ],
+          "available_only_on_qa9_actual_circuit": true
         }
       ]
     }
@@ -601,6 +620,16 @@
           "4": "aux-east"
         },
         "operating_west_a": 175
+      },
+      "F4": {
+        "open_bonds": [],
+        "floating_pads": [
+          "1"
+        ],
+        "finite_pads": {
+          "4": "aux-east"
+        },
+        "operating_west_a": 175
       }
     },
     "safety": "Teams awaiting confirmation shall be physically at signed isolated waiting points before pad 1 goes into a still-unqualified transitional clamp. Occupied return routes already verified through that stage may continue.",
@@ -609,7 +638,8 @@
       "T16": "x-lot-5",
       "D14": "joint-qa9",
       "D1": "qa9-west-after-4",
-      "D4": "qa9-east-after-1"
+      "D4": "qa9-east-after-1",
+      "F4": "qa9-floating-west"
     }
   },
   "thermal_contact_calibration": {
@@ -691,13 +721,26 @@
     "mount_precondition": "one accepted protection lease for each crew at its actual known isolated point. The stage certification for work stays separate from the mechanical mounting operation.",
     "examples_current_switches": [
       "BASE/D14/D1/C16",
-      "BASE/D14/D4/C16"
+      "BASE/D14/D4/C16",
+      "BASE/D14/F4/D4/C16"
     ],
     "remove_physical_pad_not_just_cable": "D1 means pad 4 removed from soil, pad 1 remains present; D4 means pad 1 removed from soil, pad 4 remains. A timeout may mean removal already occurred. Fresh single-lead witness and active protected rights decide whether the next physical action and the pending job may proceed.",
     "bidirectional_followup_possible": "work on two isolated near circuits can proceed subject to leave/hold rules; an accepted independent permit is not automatically revoked by missing a second command",
     "stage_revision_candidate_relationship": "aux-west/east refer to a separately calibrated temporary strap. Earlier probe-h5 is not calibration for the aux-west strap.",
     "c16_west_trial_current_a": 165,
-    "not_a_replaceable_direct_return_check": true
+    "not_a_replaceable_direct_return_check": true,
+    "operator_after_release": {
+      "actual_s": 153,
+      "received_s": 153.2,
+      "primary": "follow-up-bond-survey.csv",
+      "availability_requires_durable_actual_pad_state_and_applicable_probe": true,
+      "return_or_first_measurement_request_s": 154,
+      "equipment_route_floating_check": "W29 bench contact, alternate W41 or pending, as allowed by live authorization and current circuit",
+      "hold_of_w29_stays_until_actual_return_for_same_permit": true,
+      "next_follow_up_after_release_s": 208,
+      "same_total_lead_zero_known_not_mechanical_removal": true,
+      "meaning": "Electrical opening and lifting the actual conductive pad are separately observed operations. If the reported mechanical status and calibrated field footprint contradict, hold the affected follow-up permit and retain other verifiable work."
+    }
   },
   "two_role_waiting_readbacks": "crew-physical-presence.csv"
 }
