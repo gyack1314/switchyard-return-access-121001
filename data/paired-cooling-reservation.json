@@ -1,0 +1,91 @@
+{
+  "scope": "Same operating desk, relay circuit revision paired-cooling-9; distinct from single-clamp commissioning. Both metallic pads 1/4 are present and connected via the measured temperature sensitive contacts, with the same underlying certified dry field and 175/125 A injections.",
+  "same_earlier_lease": "The west-directed sleeve, thermal state restored at 277, is binding for the already started initial verification. It must continue as actually installed at 255 unless a separately allowed physical change is confirmed.",
+  "frame": "absolute event seconds, not wall time",
+  "thermal_fitting": {
+    "spacing_mm": 24,
+    "width_and_heat_transfer_material": "clamp-live-thermal.json, used separately on each pad",
+    "heat_source_location": "both clamp faces connected to the circuit, with own electrical work contribution",
+    "scope_of_certification": "Site current balance and each applied coupon relation must hold at the actual contemporary face temperature. Opposite clamps remain coupled through actual soil."
+  },
+  "coupon_table": "paired-jaw-temperature-bench.csv",
+  "frozen_packets": [
+    {
+      "file": "coupled-same-face-hot-west-t277.csv",
+      "lot": "paired-cooling-9",
+      "physical_s": 277,
+      "attach_available_s": 277.15,
+      "origin": "independent clamp thermistor lines per sleeve station",
+      "sha256": "66ad3ab954c5079b70d0ed61e15249118bb7cff1a0ebd743a64a43a6c81ac7dc"
+    },
+    {
+      "file": "coupled-same-face-hot-west-t288.csv",
+      "lot": "paired-cooling-9",
+      "physical_s": 288,
+      "attach_available_s": 288.15,
+      "origin": "independent clamp thermistor lines per sleeve station",
+      "sha256": "03530cdd8d38efe2b86dc842ecb8700d2396b1707bb482ede748fe4f1ab8ecb6"
+    },
+    {
+      "file": "coupled-same-face-cool-west-t277.csv",
+      "lot": "paired-cooling-9",
+      "physical_s": 277,
+      "attach_available_s": 277.15,
+      "origin": "independent clamp thermistor lines per sleeve station",
+      "sha256": "b9c0be5c50fc6b6022546b15a4c1d41f209be0f9dd9d0f7dcbc94857be60d75c"
+    },
+    {
+      "file": "coupled-same-face-cool-west-t288.csv",
+      "lot": "paired-cooling-9",
+      "physical_s": 288,
+      "attach_available_s": 288.15,
+      "origin": "independent clamp thermistor lines per sleeve station",
+      "sha256": "1fe68f7d983e0c54d5aa74e79c622f9c2ad2883d8064410f80ebc0370caf4e83"
+    }
+  ],
+  "initial_measurements": {
+    "front_and_back_C": 42,
+    "plus_minus_C": 0.12,
+    "initial_epoch_s": 250
+  },
+  "actions": {
+    "physical_only_one_sleeve_available": true,
+    "possible_confirmed_mount_s": 255,
+    "only_interchange_windows_s": [
+      288,
+      295
+    ],
+    "eastern_shared_receiver_has_one_instrument_available_s": [
+      304,
+      307
+    ],
+    "require_actual_west_return_before_shift": "in applicable qualified W21 operation, checkout at 280 after being certified, retain existing access while in use; wait for actual check-in, not just planned end 288",
+    "request_s": 287.5,
+    "planned_actual_west_return_s": 288,
+    "late_actual_west_return_s": 294.5,
+    "effective_cooling_until_s": 308,
+    "follow_up_holds": [
+      "W21",
+      "W41"
+    ],
+    "at_296": "after actual change or missed 288, hand over next W41 approval and separately a new W21 return-lane renewal at 304; resolve prior thermal trace before these acknowledgements. Existing valid lease tie to exact accepted return may not be erased."
+  },
+  "booking": {
+    "west_active_interval_s": [
+      280,
+      288
+    ],
+    "east_meter_request_actual_interval_s": [
+      304,
+      307
+    ],
+    "W21_followup_s": [
+      304,
+      307
+    ],
+    "both_venues_with_independent_current_permits": "use only when confirmed across the promised interval, else honor initial West protection plus explicit pending leg",
+    "W41_touch_uncertainty_v": 0.12,
+    "W21_step_uncertainty_v": 0.06
+  },
+  "readback": "Use cooling_loop cool as actual west at 255. From cool send reassign-east and, if necessary, read from an independent process. Time metadata comes from separate field-readbacks; both branches at each allowed epoch run actual fixture, including lost-but-moved or still-west."
+}

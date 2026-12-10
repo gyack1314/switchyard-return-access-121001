@@ -1,0 +1,9 @@
+case,equipment,physical_s,received_s,claim,scope
+on-time,qa-east,280,280.1,actual checkout W21,paired-cooling-9
+on-time,qa-east,287.8,287.95,actual return W21,paired-cooling-9
+on-time,control,288,288.1,west cooling removed or independently latched east,paired-cooling-9
+late,qa-east,280,280.1,actual checkout W21,paired-cooling-9
+late,qa-east,294.5,294.6,actual return W21,paired-cooling-9
+late,control,295,295.1,west cooling removed or independently latched east,paired-cooling-9
+both,meter,296,296,"new W41 next booking [304,307)",paired-cooling-9
+both,qa-east,296,296,"new W21 return booking [304,307)",paired-cooling-9

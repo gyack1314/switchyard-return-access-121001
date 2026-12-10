@@ -772,5 +772,6 @@
     }
   },
   "two_role_waiting_readbacks": "crew-physical-presence.csv",
-  "replacement_heat_sensitive_clamp_facing_w21": "clamp-live-thermal.json"
+  "replacement_heat_sensitive_clamp_facing_w21": "clamp-live-thermal.json",
+  "replacement_heat_sensitive_clamp_facing_w21_with_sleeve_contention": "paired-cooling-reservation.json"
 }

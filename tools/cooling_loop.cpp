@@ -25,8 +25,8 @@ int main(int argc,char** argv) {
     if(std::stoi(argv[5])!=version)return 9;
     if(std::stoi(argv[6])!=version+1)return 9;
     const bool supported = (phase=="ambient" && desired=="cool")
-        || (phase=="cool" && desired=="interrupted")
-        || ((phase=="cool" || phase=="interrupted") && desired=="retired");
+        || (phase=="cool" && (desired=="interrupted" || desired=="reassign-east"))
+        || ((phase=="cool" || phase=="interrupted" || phase=="reassign-east") && desired=="retired");
     if(!supported)return 8;
     if(physical=="stayed")return 75;
     if(physical!="moved"&&physical!="moved-no-reply")return 2;
