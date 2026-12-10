@@ -294,7 +294,7 @@
         205
       ],
       "position_on_proposal": "W00",
-      "return_latest_s": 205,
+      "return_latest_s": 244,
       "protection_windows_s": {
         "ordinary": [
           140,
@@ -304,7 +304,11 @@
           154,
           199
         ]
-      }
+      },
+      "alternate_late_window_s": [
+        211,
+        244
+      ]
     }
   ],
   "events": [

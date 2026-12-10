@@ -1,0 +1,15 @@
+condition,x_m,y_m,potential_v
+uniform-drive,7,10,0.53405423
+uniform-drive,18,11,1.38799501
+uniform-drive,24,16,2.11567386
+uniform-drive,32,25,3.15711419
+uniform-drive,44,29,3.91878834
+uniform-drive,53,27,4.06085860
+uniform-drive,65,34,4.09858732
+dry-boundary,7,10,0.71137843
+dry-boundary,18,11,1.83327137
+dry-boundary,24,16,2.51663833
+dry-boundary,32,25,3.44721296
+dry-boundary,44,29,4.62476046
+dry-boundary,53,27,5.39087053
+dry-boundary,65,34,6.37097836

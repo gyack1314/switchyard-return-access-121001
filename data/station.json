@@ -1226,5 +1226,11 @@
   "boundary_value_v": {
     "west": 0.0,
     "south": 0.0
+  },
+  "exclusive_equipment_positions": {
+    "cabinet-b": [
+      "W41",
+      "W11"
+    ]
   }
 }
