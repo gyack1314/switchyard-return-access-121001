@@ -87,5 +87,41 @@
     "W41_touch_uncertainty_v": 0.12,
     "W21_step_uncertainty_v": 0.06
   },
-  "readback": "Use cooling_loop cool as actual west at 255. From cool send reassign-east and, if necessary, read from an independent process. Time metadata comes from separate field-readbacks; both branches at each allowed epoch run actual fixture, including lost-but-moved or still-west."
+  "readback": "Use cooling_loop cool as actual west at 255. From cool send reassign-east and, if necessary, read from an independent process. Time metadata comes from separate field-readbacks; both branches at each allowed epoch run actual fixture, including lost-but-moved or still-west.",
+  "post_transfer_supply_desk": {
+    "before_actual_choice": {
+      "west_current_a": 175,
+      "east_current_a": 125,
+      "clock": "paired-cooling-9",
+      "revision": 4
+    },
+    "new_request_at_s": 296.5,
+    "actual_mode_eligible_s": 299,
+    "physical_lease_from_s": 299,
+    "physical_lease_until_s": 307,
+    "hardware_terminal": "source_level",
+    "one_limiter_is_available": true,
+    "options": {
+      "keep-nameplate": [
+        175,
+        125
+      ],
+      "reduce-west": [
+        155,
+        125
+      ],
+      "reduce-east": [
+        175,
+        105
+      ]
+    },
+    "independent_prerequisites": {
+      "reduce-west": "West exam controller must release rated-port certification for this window. If still booked at rating, do not cut.",
+      "reduce-east": "East exam controller must release rated-port certification for this window. If still booked at rating, do not cut.",
+      "keep-nameplate": "preserves both rating requests, may prevent one or both route approvals."
+    },
+    "basis": "A requested reduction does not change applied source currents or the thermal states. Confirm terminal and appropriate pickup meter to get the enrolled source history. After actual change, both retained clips continue from existing thermal field, recalculate until 307 and honor protected route usage.",
+    "same_operation": "304 term final grant of W41/renewal W21 and actual dispatch of independent field instruments. On lost reply, issue no unsafe permit assuming a reduction. An already released rating may still have an unexecuted command after the identical timeout.",
+    "authorization_source": "paired-supply-authority.csv"
+  }
 }

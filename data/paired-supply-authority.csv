@@ -1,0 +1,7 @@
+case,site_lot,control,evidence_time_s,received_s,rating_status,for_window,reference
+west-released,paired-cooling-9,west-exam,297,297.2,may-reduce,[299;307),release-W17
+west-released,paired-cooling-9,east-exam,297,297.2,rated-only,[299;307),rating-E28
+both-choice,paired-cooling-9,west-exam,297,297.2,may-reduce,[299;307),release-W17
+both-choice,paired-cooling-9,east-exam,297,297.2,may-reduce,[299;307),release-E28
+stale-west,prior-bay-8,west-exam,293,297.2,may-reduce,[299;307),old-W16
+after-loss,paired-cooling-9,centred-readback,300,300.2,see-actual-source_level,[299;307),verify-applied-supply
