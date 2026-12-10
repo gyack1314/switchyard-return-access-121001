@@ -1,0 +1,28 @@
+[
+  {
+    "id": "damp-soil",
+    "extent_m": [
+      84,
+      70
+    ],
+    "left_v": 0,
+    "right_v": 12,
+    "top_bottom": "insulated",
+    "interface_m": 31,
+    "left_sheet_siemens": 2.4,
+    "right_sheet_siemens": 2.4
+  },
+  {
+    "id": "dry-strip",
+    "extent_m": [
+      84,
+      70
+    ],
+    "left_v": 0,
+    "right_v": 12,
+    "top_bottom": "insulated",
+    "interface_m": 31,
+    "left_sheet_siemens": 2.4,
+    "right_sheet_siemens": 0.31
+  }
+]

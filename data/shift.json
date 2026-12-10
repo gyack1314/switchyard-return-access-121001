@@ -1,0 +1,360 @@
+{
+  "initial_closed_bonds": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "candidates": [
+    {
+      "config": "C00",
+      "open_bonds": [
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C01",
+      "open_bonds": [
+        "4"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C02",
+      "open_bonds": [
+        "4",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C03",
+      "open_bonds": [
+        "3"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C04",
+      "open_bonds": [
+        "3",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C05",
+      "open_bonds": [
+        "3",
+        "4"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C06",
+      "open_bonds": [
+        "3",
+        "4",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C07",
+      "open_bonds": [
+        "2"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C08",
+      "open_bonds": [
+        "2",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C09",
+      "open_bonds": [
+        "2",
+        "4"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C10",
+      "open_bonds": [
+        "2",
+        "4",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C11",
+      "open_bonds": [
+        "2",
+        "3"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C12",
+      "open_bonds": [
+        "2",
+        "3",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C13",
+      "open_bonds": [
+        "2",
+        "3",
+        "4"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C14",
+      "open_bonds": [
+        "1"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C15",
+      "open_bonds": [
+        "1",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C16",
+      "open_bonds": [
+        "1",
+        "4"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C17",
+      "open_bonds": [
+        "1",
+        "4",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C18",
+      "open_bonds": [
+        "1",
+        "3"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C19",
+      "open_bonds": [
+        "1",
+        "3",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C20",
+      "open_bonds": [
+        "1",
+        "3",
+        "4"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C21",
+      "open_bonds": [
+        "1",
+        "2"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C22",
+      "open_bonds": [
+        "1",
+        "2",
+        "5"
+      ],
+      "ticket": "metering"
+    },
+    {
+      "config": "C23",
+      "open_bonds": [
+        "1",
+        "2",
+        "4"
+      ],
+      "ticket": "metering"
+    }
+  ],
+  "crew_requests": [
+    {
+      "crew": "qa-east",
+      "entry": "W03",
+      "check": [
+        "W23",
+        "W38"
+      ],
+      "valid_return_sets": [
+        [
+          "W21",
+          "W03"
+        ],
+        [
+          "W35",
+          "W02"
+        ]
+      ],
+      "window_s": [
+        0,
+        230
+      ],
+      "position_on_proposal": "W23",
+      "return_latest_s": 230,
+      "protection_windows_s": {
+        "ordinary": [
+          140,
+          184
+        ],
+        "alternates": [
+          154,
+          199
+        ]
+      }
+    },
+    {
+      "crew": "qa-west",
+      "entry": "W52",
+      "check": [
+        "W47"
+      ],
+      "valid_return_sets": [
+        [
+          "W52"
+        ],
+        [
+          "W43",
+          "W08"
+        ]
+      ],
+      "window_s": [
+        17,
+        255
+      ],
+      "position_on_proposal": "W47",
+      "return_latest_s": 255,
+      "protection_windows_s": {
+        "ordinary": [
+          140,
+          184
+        ],
+        "alternates": [
+          154,
+          199
+        ]
+      }
+    },
+    {
+      "crew": "meter",
+      "entry": "W00",
+      "check": [
+        "W10",
+        "W42"
+      ],
+      "valid_return_sets": [
+        [
+          "W10",
+          "W00"
+        ],
+        [
+          "W41",
+          "W11"
+        ]
+      ],
+      "window_s": [
+        120,
+        205
+      ],
+      "position_on_proposal": "W00",
+      "return_latest_s": 205,
+      "protection_windows_s": {
+        "ordinary": [
+          140,
+          184
+        ],
+        "alternates": [
+          154,
+          199
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "s": 0,
+      "action": "enter",
+      "crew": "qa-east"
+    },
+    {
+      "s": 17,
+      "action": "enter",
+      "crew": "qa-west"
+    },
+    {
+      "s": 95,
+      "action": "propose",
+      "config": "C16"
+    },
+    {
+      "s": 116,
+      "action": "review-active-return",
+      "crew": "qa-east"
+    },
+    {
+      "s": 132,
+      "action": "request-entry",
+      "crew": "meter"
+    },
+    {
+      "s": 138,
+      "action": "confirm-candidate"
+    },
+    {
+      "s": 144,
+      "action": "read-interlock-for-switch"
+    },
+    {
+      "s": 210,
+      "action": "return",
+      "crew": "qa-east"
+    },
+    {
+      "s": 211,
+      "action": "request-entry",
+      "crew": "meter"
+    },
+    {
+      "s": 238,
+      "action": "return",
+      "crew": "qa-west"
+    }
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "extent_m": [
+    84,
+    70
+  ],
+  "grid": [
+    384,
+    256
+  ],
+  "regions": [
+    {
+      "x_m": [
+        0,
+        31.1
+      ],
+      "sheet_siemens": 2.4
+    },
+    {
+      "x_m": [
+        31.1,
+        48.3
+      ],
+      "sheet_siemens": 0.95
+    },
+    {
+      "x_m": [
+        48.3,
+        84
+      ],
+      "sheet_siemens": 1.7
+    }
+  ],
+  "edges": {
+    "west": "0 V",
+    "east": "insulated",
+    "north": "insulated",
+    "south": "0 V"
+  },
+  "injections": [
+    {
+      "xy_m": [
+        24,
+        25
+      ],
+      "radius_m": 2.5,
+      "current_a": 165
+    },
+    {
+      "xy_m": [
+        54,
+        37
+      ],
+      "radius_m": 2.2,
+      "current_a": 125
+    }
+  ],
+  "bond_pads": [
+    {
+      "id": "0",
+      "rect_m": [
+        12,
+        23,
+        15,
+        29
+      ],
+      "potential_v": 0
+    },
+    {
+      "id": "1",
+      "rect_m": [
+        23,
+        23,
+        26,
+        29
+      ],
+      "potential_v": 0
+    },
+    {
+      "id": "2",
+      "rect_m": [
+        34,
+        23,
+        37,
+        29
+      ],
+      "potential_v": 0
+    },
+    {
+      "id": "3",
+      "rect_m": [
+        45,
+        23,
+        48,
+        29
+      ],
+      "potential_v": 0
+    },
+    {
+      "id": "4",
+      "rect_m": [
+        56,
+        23,
+        59,
+        29
+      ],
+      "potential_v": 0
+    },
+    {
+      "id": "5",
+      "rect_m": [
+        67,
+        23,
+        70,
+        29
+      ],
+      "potential_v": 0
+    }
+  ],
+  "walks": [
+    {
+      "id": "W00",
+      "xy_m": [
+        [
+          6,
+          4.0
+        ],
+        [
+          21.0,
+          6.0
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W01",
+      "xy_m": [
+        [
+          6,
+          7.9
+        ],
+        [
+          21.0,
+          9.9
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W02",
+      "xy_m": [
+        [
+          6,
+          11.8
+        ],
+        [
+          21.0,
+          13.8
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W03",
+      "xy_m": [
+        [
+          6,
+          15.7
+        ],
+        [
+          21.0,
+          17.7
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W04",
+      "xy_m": [
+        [
+          6,
+          19.6
+        ],
+        [
+          21.0,
+          21.6
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W05",
+      "xy_m": [
+        [
+          6,
+          23.5
+        ],
+        [
+          21.0,
+          25.5
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W06",
+      "xy_m": [
+        [
+          6,
+          27.4
+        ],
+        [
+          21.0,
+          29.4
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W07",
+      "xy_m": [
+        [
+          6,
+          31.3
+        ],
+        [
+          21.0,
+          33.3
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W08",
+      "xy_m": [
+        [
+          6,
+          35.2
+        ],
+        [
+          21.0,
+          37.2
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W09",
+      "xy_m": [
+        [
+          6,
+          39.1
+        ],
+        [
+          21.0,
+          41.1
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W10",
+      "xy_m": [
+        [
+          6,
+          43.0
+        ],
+        [
+          21.0,
+          45.0
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W11",
+      "xy_m": [
+        [
+          6,
+          46.9
+        ],
+        [
+          21.0,
+          48.9
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W12",
+      "xy_m": [
+        [
+          6,
+          50.8
+        ],
+        [
+          21.0,
+          52.8
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W13",
+      "xy_m": [
+        [
+          6,
+          54.699999999999996
+        ],
+        [
+          21.0,
+          56.699999999999996
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W14",
+      "xy_m": [
+        [
+          6,
+          58.6
+        ],
+        [
+          21.0,
+          60.6
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W15",
+      "xy_m": [
+        [
+          6,
+          62.5
+        ],
+        [
+          21.0,
+          64.5
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W16",
+      "xy_m": [
+        [
+          24,
+          4.0
+        ],
+        [
+          39.0,
+          6.0
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W17",
+      "xy_m": [
+        [
+          24,
+          7.9
+        ],
+        [
+          39.0,
+          9.9
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W18",
+      "xy_m": [
+        [
+          24,
+          11.8
+        ],
+        [
+          39.0,
+          13.8
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W19",
+      "xy_m": [
+        [
+          24,
+          15.7
+        ],
+        [
+          39.0,
+          17.7
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W20",
+      "xy_m": [
+        [
+          24,
+          19.6
+        ],
+        [
+          39.0,
+          21.6
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W21",
+      "xy_m": [
+        [
+          24,
+          23.5
+        ],
+        [
+          39.0,
+          25.5
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W22",
+      "xy_m": [
+        [
+          24,
+          27.4
+        ],
+        [
+          39.0,
+          29.4
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W23",
+      "xy_m": [
+        [
+          24,
+          31.3
+        ],
+        [
+          39.0,
+          33.3
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W24",
+      "xy_m": [
+        [
+          24,
+          35.2
+        ],
+        [
+          39.0,
+          37.2
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W25",
+      "xy_m": [
+        [
+          24,
+          39.1
+        ],
+        [
+          39.0,
+          41.1
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W26",
+      "xy_m": [
+        [
+          24,
+          43.0
+        ],
+        [
+          39.0,
+          45.0
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W27",
+      "xy_m": [
+        [
+          24,
+          46.9
+        ],
+        [
+          39.0,
+          48.9
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W28",
+      "xy_m": [
+        [
+          24,
+          50.8
+        ],
+        [
+          39.0,
+          52.8
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W29",
+      "xy_m": [
+        [
+          24,
+          54.699999999999996
+        ],
+        [
+          39.0,
+          56.699999999999996
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W30",
+      "xy_m": [
+        [
+          24,
+          58.6
+        ],
+        [
+          39.0,
+          60.6
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W31",
+      "xy_m": [
+        [
+          24,
+          62.5
+        ],
+        [
+          39.0,
+          64.5
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W32",
+      "xy_m": [
+        [
+          42,
+          4.0
+        ],
+        [
+          57.0,
+          6.0
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W33",
+      "xy_m": [
+        [
+          42,
+          7.9
+        ],
+        [
+          57.0,
+          9.9
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W34",
+      "xy_m": [
+        [
+          42,
+          11.8
+        ],
+        [
+          57.0,
+          13.8
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W35",
+      "xy_m": [
+        [
+          42,
+          15.7
+        ],
+        [
+          57.0,
+          17.7
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W36",
+      "xy_m": [
+        [
+          42,
+          19.6
+        ],
+        [
+          57.0,
+          21.6
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W37",
+      "xy_m": [
+        [
+          42,
+          23.5
+        ],
+        [
+          57.0,
+          25.5
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W38",
+      "xy_m": [
+        [
+          42,
+          27.4
+        ],
+        [
+          57.0,
+          29.4
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W39",
+      "xy_m": [
+        [
+          42,
+          31.3
+        ],
+        [
+          57.0,
+          33.3
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W40",
+      "xy_m": [
+        [
+          42,
+          35.2
+        ],
+        [
+          57.0,
+          37.2
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W41",
+      "xy_m": [
+        [
+          42,
+          39.1
+        ],
+        [
+          57.0,
+          41.1
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W42",
+      "xy_m": [
+        [
+          42,
+          43.0
+        ],
+        [
+          57.0,
+          45.0
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W43",
+      "xy_m": [
+        [
+          42,
+          46.9
+        ],
+        [
+          57.0,
+          48.9
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W44",
+      "xy_m": [
+        [
+          42,
+          50.8
+        ],
+        [
+          57.0,
+          52.8
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W45",
+      "xy_m": [
+        [
+          42,
+          54.699999999999996
+        ],
+        [
+          57.0,
+          56.699999999999996
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W46",
+      "xy_m": [
+        [
+          42,
+          58.6
+        ],
+        [
+          57.0,
+          60.6
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W47",
+      "xy_m": [
+        [
+          42,
+          62.5
+        ],
+        [
+          57.0,
+          64.5
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W48",
+      "xy_m": [
+        [
+          60,
+          4.0
+        ],
+        [
+          75.0,
+          6.0
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W49",
+      "xy_m": [
+        [
+          60,
+          7.9
+        ],
+        [
+          75.0,
+          9.9
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W50",
+      "xy_m": [
+        [
+          60,
+          11.8
+        ],
+        [
+          75.0,
+          13.8
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W51",
+      "xy_m": [
+        [
+          60,
+          15.7
+        ],
+        [
+          75.0,
+          17.7
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W52",
+      "xy_m": [
+        [
+          60,
+          19.6
+        ],
+        [
+          75.0,
+          21.6
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W53",
+      "xy_m": [
+        [
+          60,
+          23.5
+        ],
+        [
+          75.0,
+          25.5
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W54",
+      "xy_m": [
+        [
+          60,
+          27.4
+        ],
+        [
+          75.0,
+          29.4
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W55",
+      "xy_m": [
+        [
+          60,
+          31.3
+        ],
+        [
+          75.0,
+          33.3
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W56",
+      "xy_m": [
+        [
+          60,
+          35.2
+        ],
+        [
+          75.0,
+          37.2
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W57",
+      "xy_m": [
+        [
+          60,
+          39.1
+        ],
+        [
+          75.0,
+          41.1
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W58",
+      "xy_m": [
+        [
+          60,
+          43.0
+        ],
+        [
+          75.0,
+          45.0
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W59",
+      "xy_m": [
+        [
+          60,
+          46.9
+        ],
+        [
+          75.0,
+          48.9
+        ]
+      ],
+      "touch_potential_v": 36,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W60",
+      "xy_m": [
+        [
+          60,
+          50.8
+        ],
+        [
+          75.0,
+          52.8
+        ]
+      ],
+      "touch_potential_v": 16,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W61",
+      "xy_m": [
+        [
+          60,
+          54.699999999999996
+        ],
+        [
+          75.0,
+          56.699999999999996
+        ]
+      ],
+      "touch_potential_v": 21,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W62",
+      "xy_m": [
+        [
+          60,
+          58.6
+        ],
+        [
+          75.0,
+          60.6
+        ]
+      ],
+      "touch_potential_v": 26,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    },
+    {
+      "id": "W63",
+      "xy_m": [
+        [
+          60,
+          62.5
+        ],
+        [
+          75.0,
+          64.5
+        ]
+      ],
+      "touch_potential_v": 31,
+      "max_step_v": 4.0,
+      "max_touch_v": 24.0,
+      "step_length_m": 1.0
+    }
+  ],
+  "shared_isolation_points": {
+    "centre-platform": {
+      "capacity": 1,
+      "walks": [
+        "W21",
+        "W35",
+        "W43"
+      ]
+    },
+    "west-stair": {
+      "capacity": 1,
+      "walks": [
+        "W52",
+        "W10"
+      ]
+    }
+  },
+  "boundary_value_v": {
+    "west": 0.0,
+    "south": 0.0
+  }
+}
